@@ -1,0 +1,24 @@
+# Las distancias de la física están en unidades del tablero (aprox. bloques).
+# Reinicia el servidor para aplicar cambios.
+physics:
+  # Unidades por segundo, 12 a 28.
+  max-speed: 19.0
+  # Unidades por segundo, 12 a 28. También se aplica el límite de arriba.
+  launch-speed: 15.0
+  # Unidades por segundo al cuadrado, 0.5 a 7.
+  gravity: 2.8
+  # Arrastre exponencial por segundo, 0 a 0.8.
+  friction: 0.24
+  # Impulso del bumper en unidades por segundo, 0 a 10.
+  bumper-force: 3.0
+  # Ganancia adicional por velocidad de la superficie, 0 a 2.
+  flipper-force: 0.50
+score:
+  left: 100
+  right: 100
+  top: 100
+game:
+  balls: 5
+display:
+  # Ticks entre actualizaciones visuales, 1 a 3. La física conserva sus 20 subpasos por tick.
+  update-interval: 1

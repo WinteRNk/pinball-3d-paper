@@ -1,0 +1,16 @@
+name: Pinball3D
+version: '2.0.1'
+main: dev.pinball.PinballPlugin
+api-version: '26.2'
+description: Pinball arcade en el mundo con física de servidor.
+commands:
+  pinball:
+    description: Comandos de Pinball3D.
+    usage: /pinball help
+permissions:
+  pinball.admin:
+    description: Crear y quitar máquinas.
+    default: op
+  pinball.play:
+    description: Jugar en una máquina.
+    default: true
