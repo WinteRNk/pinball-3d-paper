@@ -285,7 +285,7 @@ final class PinballTable {
     }
 
     private void arcadeTrim(World world) {
-        // Cabinet strips sit outside the collision surface. Inlays sit flat on the playfield.
+        // Las tiras del gabinete quedan fuera de la superficie de colisión; las incrustaciones van al ras del tablero.
         box(world, Material.LIGHT_BLUE_CONCRETE, -0.13, -0.08, 0.05, 0.05, 0.07, 5.2);
         box(world, Material.MAGENTA_CONCRETE, 3.08, -0.08, 0.05, 0.05, 0.07, 5.2);
         box(world, Material.LIGHT_BLUE_CONCRETE, -0.08, 4.97, 0.99, 3.16, 0.07, 0.21);

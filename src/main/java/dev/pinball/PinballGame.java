@@ -2,7 +2,7 @@ package dev.pinball;
 
 import java.util.Arrays;
 
-/** Deterministic simulation in board units. Positive Y points uphill. */
+/** Simulación determinista en unidades del tablero. El eje Y positivo apunta cuesta arriba. */
 final class PinballGame {
     static final double WIDTH = 3.0;
     static final double LENGTH = 5.0;
@@ -27,7 +27,7 @@ final class PinballGame {
     private static final int ALL_TARGETS = (1 << TARGETS.length) - 1;
     static final double BUMPER_RADIUS = 0.24;
     static final double[][] GUIDES = {{0.08, 1.38, 0.51, 0.83}, {2.58, 1.38, 2.15, 0.83}};
-    // Alternate verified exit angles so the launcher feeds both sides of the table.
+    // Alterna ángulos de salida comprobados para lanzar hacia ambos lados del tablero.
     private static final double[][] SERVES = {
         {-13.60, -5.00}, {-12.80, -2.50}, {-13.60, -3.00},
         {-11.20, -3.00}, {-14.00, -1.50}
@@ -120,7 +120,7 @@ final class PinballGame {
 
         if (phase == Phase.LAUNCH) {
             if (y >= LENGTH - 0.20) {
-                // The curved return rail turns the launch across the top of the playfield.
+                // El riel curvo desvía el saque por la parte superior del tablero.
                 double[] serve = SERVES[(ball - 1) % SERVES.length];
                 double strength = settings.launchSpeed() / 15.0;
                 y = LENGTH - 0.20;
@@ -150,7 +150,7 @@ final class PinballGame {
             y = LENGTH - RADIUS;
             vy = -Math.abs(vy) * 0.81;
         }
-        // Once the ball begins crossing the return rail, keep it on the playfield side.
+        // Cuando la bola empieza a cruzar el riel de retorno, mantenla del lado del tablero.
         if (y < DIVIDER_END + RADIUS && x > DIVIDER - RADIUS) {
             x = DIVIDER - RADIUS;
             if (vx > 0) vx *= -0.82;
@@ -207,7 +207,7 @@ final class PinballGame {
         x = ax + px + nx * reach;
         y = ay + py + ny * reach;
 
-        // The tip moves faster than the pivot. Only closing contacts transfer energy.
+        // La punta se mueve más rápido que el pivote. Solo se transfiere energía si la palanca y la bola se acercan.
         double surfaceNormalSpeed = angularVelocity * (-py * nx + px * ny);
         double closing = vx * nx + vy * ny - surfaceNormalSpeed;
         if (closing < 0) {
@@ -265,7 +265,7 @@ final class PinballGame {
                 completedBanks++;
                 score += 1000;
                 if (extraBalls < MAX_EXTRA_BALLS) extraBalls++;
-                // Keep the last light locked out until we leave it after the reset.
+                // Después del reinicio, la última luz no vuelve a activarse hasta que la bola salga de ella.
                 previousTarget = index;
             }
             return;

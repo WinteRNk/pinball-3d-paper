@@ -1,8 +1,9 @@
-# Verificación de Neon Pinball 3D 2.0.1
+# Verificación de Pinball 3D 2.0.1
 
 - **22 pruebas automatizadas aprobadas** con Java 25. Cubren rebotes, colisiones a alta velocidad, controles y retorno de las palancas, caída con los dos botones pulsados, los cinco saques salvables, luces, jackpot, tope de bolas extra, revancha y la pérdida de una sola bola si se atasca.
 - Compilación directa con ECJ 3.44.0 contra la API oficial `26.2.build.135-stable`. El proyecto incluye Maven para recompilar.
-- En una verificación posterior con Paper 26.2 (build 135) se comprobó que la máquina se crea y que sus entidades se retiran al desmontarla. Quedan pendientes una partida completa con clientes conectados, el rendimiento en juego y la respuesta de las palancas con latencia real.
+- Con Paper 26.2 build 135 se comprobó la creación de la máquina y la retirada de sus entidades al desmontarla.
+- Prueba manual reportada: una partida completa y uso de ambas palancas con otra persona conectada. No hay mediciones registradas de latencia ni rendimiento.
 
 ## Prueba de aceptación en un servidor de ensayo
 

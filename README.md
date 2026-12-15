@@ -1,12 +1,10 @@
-# Neon Pinball 3D 2.0.1
-
-[Descargar JAR para Paper](downloads/Pinball3D-Paper-26.2-2.0.1.jar?raw=true)
+# Pinball 3D 2.0.1
 
 Plugin para servidores **Paper 26.2, build 135, con Java 25**. Los jugadores pueden entrar con Minecraft Java vanilla. [Paper](https://docs.papermc.io/paper/getting-started/) · [Referencia de la API](https://jd.papermc.io/paper/26.2/)
 
 ## Instalación y primera partida
 
-1. Con el servidor detenido, coloca `Pinball3D-Paper-26.2-2.0.1.jar` en `plugins/`. Si actualizas desde Pinball3D anterior, reemplaza el JAR y conserva `plugins/Pinball3D/`.
+1. Descarga [el JAR 2.0.1](downloads/Pinball3D-Paper-26.2-2.0.1.jar?raw=true). Con el servidor detenido, coloca el JAR en `plugins/`. Si actualizas desde Pinball3D anterior, reemplaza el JAR y conserva `plugins/Pinball3D/`.
 2. Entra como operador, párate ante un suelo de bloques completos con **unos 4 × 6 bloques libres y 3 de altura**, mira hacia donde irá el tablero y usa `/pinball create`.
 3. Acércate al extremo bajo de la máquina y haz **clic derecho sobre el tablero**. También puedes usar `/pinball play`.
 4. **Agáchate** para lanzar. **Clic izquierdo** mueve la palanca izquierda. **Clic derecho apuntando al tablero** mueve la derecha. La tecla de intercambiar manos, **F** por defecto, activa esa misma palanca.
